@@ -1,26 +1,44 @@
-'use client'
+"use client";
 
-import { FaEnvelope, FaGithub, FaLinkedin } from 'react-icons/fa';
+import { FaEnvelope, FaGithub, FaLinkedin, FaTelegram } from "react-icons/fa";
 
 export function FooterComponent() {
   return (
-    <footer className="bg-white text-white py-8">
-      <div className="max-w-6xl mx-auto px-[6%] flex flex-col md:flex-row justify-between items-center">
-        <div className="mb-4 md:mb-0">
-          <p className="text-black">&copy; 2024 Aakash S. All rights reserved.</p>
-        </div>
-        <div className="flex items-center space-x-4">
-          <a href="https://github.com/AakashAK01" target="_blank" rel="noopener noreferrer" className="text-black hover:text-white transition-colors duration-200">
-            <FaGithub size={24} />
+    <footer className="border-t border-[var(--line)] bg-[var(--void-elevated)] py-8">
+      <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 md:flex-row md:px-10 lg:px-16">
+        <p className="font-display text-xs uppercase tracking-wider text-[var(--fog)]">
+          © {new Date().getFullYear()} Aakash S — Web3 · Flutter · Games
+        </p>
+        <div className="flex items-center gap-4">
+          <a
+            href="https://github.com/AakashAK01"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[var(--fog)] transition hover:text-[var(--cyan)]"
+          >
+            <FaGithub size={20} />
           </a>
-          <a href="https://www.linkedin.com/in/aakashsaravanannkl/" target="_blank" rel="noopener noreferrer" className="text-black hover:text-white transition-colors duration-200">
-            <FaLinkedin size={24} />
+          <a
+            href="https://www.linkedin.com/in/aakashsaravanannkl/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[var(--fog)] transition hover:text-[var(--cyan)]"
+          >
+            <FaLinkedin size={20} />
           </a>
-          {/* <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="text-black hover:text-white transition-colors duration-200">
-            <FaTwitter size={24} />
-          </a> */}
-          <a href="mailto:aakashnkl@gmail.com" className="text-black hover:text-white transition-colors duration-200">
-            <FaEnvelope size={24} />
+          <a
+            href="https://t.me/tokenxgames"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[var(--fog)] transition hover:text-[var(--cyan)]"
+          >
+            <FaTelegram size={20} />
+          </a>
+          <a
+            href="mailto:aakashnkl@gmail.com"
+            className="text-[var(--fog)] transition hover:text-[var(--cyan)]"
+          >
+            <FaEnvelope size={20} />
           </a>
         </div>
       </div>

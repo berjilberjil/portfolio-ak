@@ -1,21 +1,19 @@
-'use client'
+"use client";
 
-import { motion, useSpring } from 'framer-motion'
+type ProgressBarProps = {
+  progress: number;
+};
 
-interface ProgressBarProps {
-  progress: number
-}
-
-export function ProgressBarComponent({ progress }: ProgressBarProps) {
-  const scaleX = useSpring(0, { stiffness: 100, damping: 30 })
-
-  scaleX.set(progress / 100)
-
+export default function ProgressBar({ progress }: ProgressBarProps) {
   return (
-    <motion.div 
-      className="fixed bottom-0 left-0 right-0 h-1 bg-white bg-opacity-20 backdrop-blur-md z-50"
-      style={{ scaleX, transformOrigin: '0% 50%' }}
-    />
-  )
+    <div className="fixed left-0 top-0 z-[60] h-[3px] w-full bg-transparent">
+      <div
+        className="h-full bg-gradient-to-r from-[var(--cyan)] via-[var(--lime)] to-[var(--coral)] transition-[width] duration-150 ease-out"
+        style={{
+          width: `${progress}%`,
+          boxShadow: "0 0 12px rgba(0,232,255,0.55)",
+        }}
+      />
+    </div>
+  );
 }
-export default ProgressBarComponent;

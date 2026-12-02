@@ -1,22 +1,23 @@
 import type { Metadata } from "next";
-import localFont from "next/font/local";
+import { Orbitron, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 
-const geistSans = localFont({
-  src: "./fonts/Poppins-Light.ttf",
-  variable: "--font-poppins-sans",
-  weight: "100 900",
+const orbitron = Orbitron({
+  subsets: ["latin"],
+  variable: "--font-orbitron",
+  weight: ["500", "600", "700", "800"],
 });
-const geistMono = localFont({
-  src: "./fonts/Poppins-Medium.ttf",
-  variable: "--font-poppins-mono",
-  weight: "100 900",
+
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  variable: "--font-space",
+  weight: ["400", "500", "600", "700"],
 });
 
 export const metadata: Metadata = {
-  title: "Aakash Portfolio",
+  title: "Aakash S — Flutter · Web3 · Games",
   description:
-    "Showcasing Aakash's professional projects, skills, and expertise in web development and design.",
+    "Flutter freelancer building TokenXGames, TON mini-apps, and next-gen fintech products.",
 };
 
 export default function RootLayout({
@@ -26,9 +27,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+      <body className={`${orbitron.variable} ${spaceGrotesk.variable} antialiased`}>
         {children}
       </body>
     </html>

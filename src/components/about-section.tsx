@@ -1,60 +1,66 @@
-'use client'
+"use client";
 
-import { motion } from 'framer-motion'
+import { motion } from "framer-motion";
 
 const aboutBlocks = [
   {
-    title: 'Experience',
-    content: 'I’m a developer with experience in mobile and web apps, specializing in fintech projects using Flutter. I’ve tackled challenges like the “30 Days, 30 Features” and learned from each project I’ve built, successful or not.'
+    title: "Experience",
+    content:
+      "Flutter freelancer shipping Web3 Telegram mini-games (TokenXGames) and high-traffic fintech products. From Flame arenas and TON wallets to BBPS payouts — I own the full mobile/web loop.",
   },
   {
-    title: 'Expertise',
-    content: 'I focus on Flutter for mobile and Next.js for web development, integrating SDKs and adding creative features like keyboard shortcuts and image generation for a better user experience.'
+    title: "Expertise",
+    content:
+      "Flutter Web + Flame game loops, GetX architecture, TON Connect, WebSockets, Next.js surfaces, and production payment flows. Comfortable from HUD polish to backend wiring.",
   },
   {
-    title: 'Philosophy',
-    content: 'Tech should solve problems and bring joy. I aim to create apps that are functional, enjoyable, and always push the limits of what’s possible.'
+    title: "Philosophy",
+    content:
+      "Games should feel unfairly fun; finance should feel invisible. I chase that overlap — responsive controls, clear stakes, and interfaces people trust under pressure.",
   },
   {
-    title: 'Goal',
-    content: 'To develop user-friendly apps that people love and scale my freelance business while continuing to learn and grow in the tech field.'
-  }
-]
+    title: "Goal",
+    content:
+      "Keep building category-defining mini-apps on Telegram/TON while helping teams ship Flutter products that look premium and run hard.",
+  },
+];
 
 export function AboutSectionComponent() {
   return (
-    <section id="about" className="py-20">
-      <div className="max-w-6xl mx-auto">
-        <motion.h2 
-          className="text-3xl md:text-4xl font-bold mb-12 text-center"
-          initial={{ opacity: 0, y: -20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
+    <section id="about" className="relative py-16 md:py-24">
+      <div className="mx-auto max-w-7xl px-6 md:px-10 lg:px-16">
+        <motion.div
+          className="mb-12 text-center"
+          initial={{ opacity: 0, y: -16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
         >
-          About Me
-        </motion.h2>
-        <motion.div 
-          className="grid grid-cols-1 md:grid-cols-2 gap-8"
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.2 }}
-        >
+          <p className="section-label mb-3">Player Bio</p>
+          <h2 className="font-display text-3xl font-bold md:text-5xl">
+            About <span className="text-gradient-cyber">Me</span>
+          </h2>
+        </motion.div>
+
+        <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
           {aboutBlocks.map((block, index) => (
             <motion.div
               key={block.title}
-              className="bg-white bg-opacity-5 backdrop-blur-md rounded-lg p-6"
+              className="hud-panel p-6 md:p-7"
               initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.1 * index }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.45, delay: 0.08 * index }}
             >
-              <h3 className="text-xl font-semibold mb-4">{block.title}</h3>
-              <p className="text-gray-300">{block.content}</p>
+              <h3 className="font-display text-sm uppercase tracking-[0.2em] text-[var(--lime)]">
+                {block.title}
+              </h3>
+              <p className="mt-3 text-[var(--fog)]">{block.content}</p>
             </motion.div>
           ))}
-        </motion.div>
+        </div>
       </div>
     </section>
-  )
+  );
 }
 
 export default AboutSectionComponent;

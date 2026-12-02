@@ -10,22 +10,11 @@ const testimonials = [
     role: 'Co-founder at Bulkpe',
     content: "Integrating Bulkpe's APIs just became simple. No, not just simple—deadly simple.Great work Aakash S and Sathish Ramasami",
     avatar: 'https://media.licdn.com/dms/image/v2/C5603AQEzInpp4fiBxA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1645216051327?e=1735171200&v=beta&t=TMZPFRr9-MCR7VoaWz0Whx-8V7yjnVcO88BOfd4wxms'
-  },
-  {
-    id: 2,
-    name: 'Jane Smith',
-    role: 'CTO, InnovateTech',
-    content: "Aakash's attention to detail and problem-solving skills are unparalleled. He delivered a complex web application on time and within budget.",
-    avatar: 'https://via.placeholder.com/80'
-  },
-  {
-    id: 3,
-    name: 'Mike Johnson',
-    role: 'Product Manager, StartupX',
-    content: "I was impressed by Aakash's ability to quickly grasp our requirements and translate them into a user-friendly interface.",
-    avatar: 'https://via.placeholder.com/80'
   }
 ];
+
+// Arrows only make sense once there is more than one real testimonial.
+const hasMultiple = testimonials.length > 1;
 
 export function TestimonialSectionComponent() {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -49,6 +38,8 @@ export function TestimonialSectionComponent() {
             <p className="text-gray-400 mb-4">{testimonials[currentIndex].role}</p>
             <p className="text-lg md:text-xl text-center max-w-2xl">{testimonials[currentIndex].content}</p>
           </div>
+          {hasMultiple && (
+          <>
           <button
             onClick={prevTestimonial}
             className="absolute left-0 top-1/2 transform -translate-y-1/2 -translate-x-12 bg-white bg-opacity-20 hover:bg-opacity-30 rounded-full p-2 focus:outline-none focus:ring-2 focus:ring-white focus:ring-opacity-50 transition"
@@ -63,6 +54,8 @@ export function TestimonialSectionComponent() {
           >
             <FaChevronRight className="w-5 h-5 text-white" />
           </button>
+          </>
+          )}
         </div>
       </div>
     </section>
