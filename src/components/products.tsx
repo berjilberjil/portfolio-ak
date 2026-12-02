@@ -82,7 +82,7 @@ export default function Products() {
             const isOpen = open === p.id;
             return (
               <li key={p.id} className="border-t border-ink/15">
-                <h3>
+                <h4>
                   <button
                     type="button"
                     aria-expanded={isOpen}
@@ -100,7 +100,14 @@ export default function Products() {
                       <span className="stretch-hover font-display block text-[clamp(1.9rem,5.5vw,4.5rem)] leading-[0.95]">
                         {p.title}
                       </span>
-                      <span className="mt-2 block text-ink-soft md:text-lg">{p.summary}</span>
+                      <span className="mt-2 block text-ink-soft md:text-lg">
+                        {p.retired && (
+                          <span className="mr-2 inline-block rounded-full border border-ink/30 px-2 py-0.5 align-[0.15em] text-xs font-medium text-ink">
+                            Retired
+                          </span>
+                        )}
+                        {p.summary}
+                      </span>
                     </span>
                     <span
                       className={`grid h-11 w-11 place-items-center rounded-full border-2 border-ink transition-[transform,background-color,color] duration-300 group-hover:bg-ink group-hover:text-paper ${
@@ -111,7 +118,7 @@ export default function Products() {
                       <Plus size={20} />
                     </span>
                   </button>
-                </h3>
+                </h4>
 
                 <AnimatePresence initial={false}>
                   {isOpen && (

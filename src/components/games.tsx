@@ -42,7 +42,7 @@ export default function Games() {
             </p>
             <p className="mt-4">
               Underneath: Telegram auth, a TON wallet, WebSocket events and one coin economy
-              shared by every game. I handed it over to the incoming team mid-project.
+              shared by every game. Then I handed it to the team that runs it now.
             </p>
           </div>
         </div>

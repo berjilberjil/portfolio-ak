@@ -33,7 +33,7 @@ export default function About() {
               they both talk to.
             </p>
             <p className="text-ink-soft">
-              Most of my work is Flutter and Next.js, with Node.js and Go on the server. So far
+              Most of my work is Flutter and Next.js, with Node.js on the server. So far
               that has meant business banking apps and dashboards at Bulkpe, multiplayer games
               for TokenXGames, a learning platform with live classes, and product sites. The
               industry changes, the job doesn&apos;t: take a rough idea and ship something

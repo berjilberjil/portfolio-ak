@@ -15,10 +15,17 @@ const body = Schibsted_Grotesk({
   display: "swap",
 });
 
+const title = "Aakash S | Flutter and full-stack developer";
+const description =
+  "I build apps, web products and games, front to back: Flutter, Next.js and Node.js. Fintech at Bulkpe, multiplayer games for Telegram, edtech and more.";
+
 export const metadata: Metadata = {
-  title: "Aakash S | Flutter and full-stack developer",
-  description:
-    "I build apps, web products and games, front to back: Flutter, Next.js, Node.js and Go. Fintech at Bulkpe, multiplayer games for Telegram, edtech and more.",
+  // Netlify sets URL to the site's main address at build time.
+  metadataBase: new URL(process.env.URL ?? "http://localhost:3000"),
+  title,
+  description,
+  openGraph: { title, description, type: "website", siteName: "Aakash S" },
+  twitter: { card: "summary_large_image", title, description },
 };
 
 export const viewport: Viewport = {

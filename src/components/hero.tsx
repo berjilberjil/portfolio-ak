@@ -8,7 +8,7 @@ export default function Hero() {
       <div className="wrap">
         <p className="flex items-center gap-2 text-sm text-ink-soft">
           <span className="animate-blink inline-block h-2.5 w-2.5 rounded-full bg-mint" aria-hidden="true" />
-          Available for freelance work
+          Open to full-time roles and freelance work
         </p>
         <h1
           aria-label="Aakash S"
@@ -27,13 +27,13 @@ export default function Hero() {
             I build apps, web products and games, front to back.
           </p>
           <p className="mt-5 max-w-[34rem] text-lg leading-relaxed text-ink-soft">
-            Flutter on mobile and web, Next.js and React for the browser, Node.js and Go
-            behind them. Shipped fintech products at Bulkpe, multiplayer games for Telegram
+            Flutter on mobile and web, Next.js and React for the browser, Node.js behind
+            them. Shipped fintech products at Bulkpe, multiplayer games for Telegram
             and a learning app for students.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
-              href="#games"
+              href="#work"
               className="rounded-full bg-ink px-6 py-3 font-medium text-paper transition-transform hover:-translate-y-0.5"
             >
               See my work

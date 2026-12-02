@@ -63,7 +63,7 @@ export default function Contact() {
                     initial={{ opacity: 0, y: 6 }}
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0 }}
-                    className="text-sun"
+                    className="text-white"
                   >
                     Copied to clipboard
                   </motion.p>
@@ -110,8 +110,8 @@ export default function Contact() {
           </div>
         </div>
 
-        <footer className="mt-24 flex flex-col gap-2 border-t border-white/20 pt-6 text-sm text-white/70 sm:flex-row sm:justify-between">
-          <p>&copy; {new Date().getFullYear()} Aakash S.</p>
+        <footer className="mt-24 flex flex-col gap-2 border-t border-white/20 pt-6 text-sm text-white/85 sm:flex-row sm:justify-between">
+          <p suppressHydrationWarning>&copy; {new Date().getFullYear()} Aakash S.</p>
           <p>Designed and built by me in Next.js and Framer Motion.</p>
         </footer>
       </div>

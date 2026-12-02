@@ -88,6 +88,8 @@ export type Product = {
   stack: string[];
   image: string;
   links: { label: string; href: string }[];
+  /** No longer live; kept for the work. */
+  retired?: boolean;
 };
 
 export const flagship = {
@@ -101,7 +103,7 @@ export const flagship = {
     "MCA filings download for vendor checks",
   ],
   stack: ["Next.js", "Flutter Web", "Flutter"],
-  image: "https://bulkpe.in/assets/three_phone.webp",
+  image: "/images/bulkpe-three-phone.webp",
   app: "https://app.bulkpe.in/",
 };
 
@@ -114,19 +116,20 @@ export const products: Product[] = [
     detail:
       "The web side of Bulkpe, used by Indian SMBs for current accounts, payouts and day-to-day finance operations. Built to stay quick as the number of accounts and transactions grows.",
     stack: ["Next.js", "Flutter Web"],
-    image: "https://bulkpe.in/assets/three_phone.webp",
+    image: "/images/bulkpe-three-phone.webp",
     links: [{ label: "Open the app", href: "https://app.bulkpe.in/" }],
   },
   {
     id: "blynk",
     title: "Blynk",
     category: "fintech",
-    summary: "Pay vendors and utility bills with a credit card.",
+    summary: "Paid vendors and utility bills with a credit card.",
     detail:
-      "Blynk, formerly Bulkpe, lets businesses pay vendors and bills by credit card at 1% and keep the card rewards. I built the Flutter screens for the payment flow, from picking a payee to the receipt.",
+      "Blynk, formerly Bulkpe, let businesses pay vendors and bills by credit card at 1% and keep the card rewards. I built the Flutter screens for the payment flow, from picking a payee to the receipt.",
     stack: ["Flutter", "Payments"],
     image: "/images/blynk.png",
     links: [],
+    retired: true,
   },
   {
     id: "billo",
@@ -160,12 +163,13 @@ export const products: Product[] = [
     id: "dpcc",
     title: "DP Career Connect",
     category: "learning",
-    summary: "Learning app and web app with live classes and quizzes.",
+    summary: "Learning app and web app that ran live classes and quizzes.",
     detail:
-      "Front end for DP Career Connect on mobile and web: live classes, quizzes and a study flow that loads fast on budget phones.",
+      "Front end for DP Career Connect on mobile and web: live classes, quizzes and a study flow that loaded fast on budget phones.",
     stack: ["Flutter", "LMS"],
     image: "/images/dp-mockup.jpg",
     links: [],
+    retired: true,
   },
 ];
 
@@ -210,7 +214,7 @@ export const bulkpeDemos: Demo[] = [
   },
   {
     title: "Bulkpe 2025 Wrapped",
-    text: "A year-in-review for Bulkpe customers that shows them how their business did in 2025. The team built it in two days.",
+    text: "A story-style year in review inside the Bulkpe dashboard. One tap walks a customer through their 2025: days with Bulkpe, transactions, money moved, their biggest day and month. It ends on a card they can download and share. The team built it in two days.",
     href: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7411301098520555520",
     linkLabel: "Open the post",
     media: {
@@ -295,7 +299,7 @@ export const skills: { name: string; group: SkillGroup }[] = [
 export const services = [
   "Flutter apps for Android, iOS and the web",
   "Web apps and dashboards in Next.js and React",
-  "APIs and backends in Node.js and Go",
+  "APIs and backends in Node.js",
   "Games and Telegram Mini Apps",
   "Payment and checkout flows",
   "Marketing and product sites",

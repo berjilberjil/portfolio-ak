@@ -4,8 +4,8 @@ import { useEffect, useState } from "react";
 import { EMAIL } from "@/lib/content";
 
 const links = [
-  { id: "games", label: "Games" },
   { id: "work", label: "Products" },
+  { id: "games", label: "Games" },
   { id: "about", label: "About" },
   { id: "contact", label: "Contact" },
 ];
@@ -22,17 +22,14 @@ export default function Nav() {
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
-          if (entry.isIntersecting) setActive(entry.target.id);
+          if (!entry.isIntersecting) continue;
+          const id = entry.target.id;
+          setActive(links.some((l) => l.id === id) ? id : null);
         }
       },
       { rootMargin: "-45% 0px -50% 0px" }
     );
-    const top = document.getElementById("top");
-    if (top) observer.observe(top);
-    links.forEach((l) => {
-      const el = document.getElementById(l.id);
-      if (el) observer.observe(el);
-    });
+    document.querySelectorAll("#top, main section[id]").forEach((el) => observer.observe(el));
 
     return () => {
       window.removeEventListener("scroll", onScroll);

@@ -32,8 +32,9 @@ export default function StretchHeading({
       className={`font-display text-[clamp(2.6rem,12vw,8.5rem)] leading-[0.86] ${className}`}
       style={{ fontVariationSettings: reduce ? '"wdth" 112, "wght" 820' : settings }}
     >
-      {lines.map((line) => (
+      {lines.map((line, i) => (
         <span key={line} className="block whitespace-nowrap">
+          {i > 0 && " "}
           {line}
         </span>
       ))}

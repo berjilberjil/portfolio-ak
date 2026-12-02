@@ -21,8 +21,8 @@ export default function Home() {
       <Nav />
       <main id="main">
         <Hero />
-        <Games />
         <Products />
+        <Games />
         <About />
         <Proof />
         <Jury />

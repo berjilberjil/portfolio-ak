@@ -40,7 +40,7 @@ export default function Proof() {
               </span>
             </figcaption>
             <p className="mt-8 max-w-[30rem] leading-relaxed text-ink-soft">
-              `` That&apos;s his post, live from LinkedIn. It&apos;s about the
+              That&apos;s his post, live from LinkedIn. It&apos;s about the
               API playground I built: developers try Bulkpe&apos;s APIs in the
               browser and copy client code in 40+ languages.
             </p>

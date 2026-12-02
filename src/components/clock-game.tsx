@@ -33,10 +33,13 @@ export default function ClockGame() {
   const numRef = useRef<HTMLSpanElement>(null);
   const arcRef = useRef<SVGCircleElement>(null);
   const handRef = useRef<SVGGElement>(null);
+  const keyAt = useRef(-Infinity);
 
   useEffect(() => {
     try {
       const saved = window.localStorage.getItem(BEST_KEY);
+      // Read after hydration on purpose: the server can't know the saved score.
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       if (saved) setBest(Number(saved));
     } catch {
       /* storage unavailable, best score just won't persist */
@@ -200,9 +203,14 @@ export default function ClockGame() {
           if (e.button !== 0) return;
           press();
         }}
+        onClick={(e) => {
+          // Screen readers activate buttons with a synthetic click and no pointer.
+          if (e.detail === 0 && performance.now() - keyAt.current > 400) press();
+        }}
         onKeyDown={(e) => {
           if ((e.key === " " || e.key === "Enter") && !e.repeat) {
             e.preventDefault();
+            keyAt.current = performance.now();
             press();
           }
         }}
