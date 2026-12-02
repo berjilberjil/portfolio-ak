@@ -107,6 +107,17 @@ export const flagship = {
 
 export const products: Product[] = [
   {
+    id: "bulkpe-web",
+    title: "Bulkpe web app",
+    category: "fintech",
+    summary: "Collections, payouts and current accounts for small businesses.",
+    detail:
+      "The web side of Bulkpe, used by Indian SMBs for current accounts, payouts and day-to-day finance operations. Built to stay quick as the number of accounts and transactions grows.",
+    stack: ["Next.js", "Flutter Web"],
+    image: "https://bulkpe.in/assets/three_phone.webp",
+    links: [{ label: "Open the app", href: "https://app.bulkpe.in/" }],
+  },
+  {
     id: "blynk",
     title: "Blynk",
     category: "fintech",
