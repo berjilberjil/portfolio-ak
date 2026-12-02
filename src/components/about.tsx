@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
 import StretchHeading from "./stretch-heading";
 import { skills, skillColors } from "@/lib/content";
@@ -21,7 +22,18 @@ export default function About() {
   return (
     <section id="about" aria-labelledby="about-title" className="bg-paper-2 py-24 md:py-32">
       <div className="wrap">
-        <StretchHeading id="about-title" lines={["About me"]} />
+        <div className="flex flex-col gap-10 xl:flex-row xl:items-end xl:justify-between">
+          <StretchHeading id="about-title" lines={["About me"]} />
+          <div className="relative aspect-[4/5] w-44 shrink-0 rotate-[2.5deg] overflow-hidden rounded-[24px] bg-white shadow-[0_30px_50px_-30px_rgba(21,23,61,0.55)] transition-transform duration-500 hover:rotate-0 sm:w-52 xl:w-60">
+            <Image
+              src="/images/aakash.jpg"
+              alt="Aakash S, arms crossed, in a white shirt"
+              fill
+              sizes="(max-width: 640px) 176px, 240px"
+              className="object-cover object-top"
+            />
+          </div>
+        </div>
 
         <div className="mt-14 grid gap-14 md:mt-20 lg:grid-cols-[minmax(0,34rem)_1fr] lg:gap-20">
           <div className="space-y-5 text-lg leading-relaxed">
