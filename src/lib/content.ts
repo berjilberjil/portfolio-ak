@@ -293,9 +293,10 @@ export const skills: { name: string; group: SkillGroup }[] = [
 ];
 
 export const services = [
-  "Telegram Mini Apps and games on TON",
   "Flutter apps for Android, iOS and the web",
-  "Payment, wallet and checkout flows",
-  "Real-time multiplayer over WebSockets",
-  "Marketing and product sites in Next.js",
+  "Web apps and dashboards in Next.js and React",
+  "APIs and backends in Node.js and Go",
+  "Games and Telegram Mini Apps",
+  "Payment and checkout flows",
+  "Marketing and product sites",
 ];

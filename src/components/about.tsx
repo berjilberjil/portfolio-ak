@@ -29,18 +29,19 @@ export default function About() {
               className="font-display text-2xl leading-snug md:text-3xl"
               style={{ fontVariationSettings: '"wdth" 95, "wght" 650' }}
             >
-              I like working where games and money overlap. Games should be fun to play.
-              Payments should feel like nothing happened.
+              I build products end to end: the mobile app, the web dashboard and the API
+              they both talk to.
             </p>
             <p className="text-ink-soft">
-              At Bulkpe I&apos;ve built payment apps and developer tools for Indian businesses.
-              For TokenXGames I built multiplayer games that run inside Telegram: game loops in
-              Flame, TON wallets, matchmaking over WebSockets and the checkout that pays for it
-              all.
+              Most of my work is Flutter and Next.js, with Node.js and Go on the server. So far
+              that has meant business banking apps and dashboards at Bulkpe, multiplayer games
+              for TokenXGames, a learning platform with live classes, and product sites. The
+              industry changes, the job doesn&apos;t: take a rough idea and ship something
+              people open every day.
             </p>
             <p className="text-ink-soft">
               I care about the details people feel without noticing: a button that responds on
-              the first tap, a timer that never drifts, an error message that says what to do
+              the first tap, a page that loads before you think about it, an error message that says what to do
               next.
             </p>
           </div>

@@ -3,7 +3,11 @@ import { LinkedInPost, LoopVideo, YouTubeLoop } from "./live-media";
 
 export default function Proof() {
   return (
-    <section id="proof" aria-labelledby="proof-title" className="py-24 md:py-32">
+    <section
+      id="proof"
+      aria-labelledby="proof-title"
+      className="py-24 md:py-32"
+    >
       <div className="wrap">
         <h2 id="proof-title" className="sr-only">
           Work at Bulkpe
@@ -36,9 +40,9 @@ export default function Proof() {
               </span>
             </figcaption>
             <p className="mt-8 max-w-[30rem] leading-relaxed text-ink-soft">
-              That&apos;s his post, live from LinkedIn. It&apos;s
-              about the API playground I built: developers try Bulkpe&apos;s
-              APIs in the browser and copy client code in 40+ languages.
+              `` That&apos;s his post, live from LinkedIn. It&apos;s about the
+              API playground I built: developers try Bulkpe&apos;s APIs in the
+              browser and copy client code in 40+ languages.
             </p>
           </figure>
 

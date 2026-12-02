@@ -16,9 +16,9 @@ const body = Schibsted_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Aakash S | Flutter developer for games and fintech",
+  title: "Aakash S | Flutter and full-stack developer",
   description:
-    "I build Flutter apps people play and pay with: multiplayer Telegram games on TON and payment products for businesses.",
+    "I build apps, web products and games, front to back: Flutter, Next.js, Node.js and Go. Fintech at Bulkpe, multiplayer games for Telegram, edtech and more.",
 };
 
 export const viewport: Viewport = {

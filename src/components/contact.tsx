@@ -35,7 +35,7 @@ export default function Contact() {
         <div className="mt-14 grid gap-14 md:mt-20 lg:grid-cols-[1fr_minmax(0,26rem)] lg:gap-20">
           <div>
             <p className="max-w-[32rem] text-lg leading-relaxed text-white/85">
-              Hiring for a Flutter role, or have a game, mini app or payments product in mind?
+              Hiring for a Flutter or full-stack role, or have an app, website or game in mind?
               Send me a few lines about it. I reply fast, with questions, a rough plan and an
               honest read on timelines.
             </p>

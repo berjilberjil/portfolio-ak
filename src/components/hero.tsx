@@ -24,12 +24,12 @@ export default function Hero() {
             className="font-display text-balance text-[clamp(1.75rem,4vw,3.25rem)] leading-[1.02]"
             style={{ fontVariationSettings: '"wdth" 92, "wght" 720' }}
           >
-            I build Flutter apps people play and pay with.
+            I build apps, web products and games, front to back.
           </p>
           <p className="mt-5 max-w-[34rem] text-lg leading-relaxed text-ink-soft">
-            Multiplayer games for Telegram on TON. Payment apps and developer tools for
-            businesses at Bulkpe. Flutter on mobile and web, Next.js when the job needs a
-            website.
+            Flutter on mobile and web, Next.js and React for the browser, Node.js and Go
+            behind them. Shipped fintech products at Bulkpe, multiplayer games for Telegram
+            and a learning app for students.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
