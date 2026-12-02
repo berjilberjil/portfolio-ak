@@ -1,35 +1,36 @@
-import type { Metadata } from "next";
-import { Orbitron, Space_Grotesk } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Anybody, Schibsted_Grotesk } from "next/font/google";
 import "./globals.css";
 
-const orbitron = Orbitron({
+const display = Anybody({
   subsets: ["latin"],
-  variable: "--font-orbitron",
-  weight: ["500", "600", "700", "800"],
+  axes: ["wdth"],
+  variable: "--font-display",
+  display: "swap",
 });
 
-const spaceGrotesk = Space_Grotesk({
+const body = Schibsted_Grotesk({
   subsets: ["latin"],
-  variable: "--font-space",
-  weight: ["400", "500", "600", "700"],
+  variable: "--font-body",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Aakash S — Flutter · Web3 · Games",
+  title: "Aakash S | Flutter developer for games and fintech",
   description:
-    "Flutter freelancer building TokenXGames, TON mini-apps, and next-gen fintech products.",
+    "I build Flutter apps people play and pay with: multiplayer Telegram games on TON and payment products for businesses.",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#edeff5",
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={`${orbitron.variable} ${spaceGrotesk.variable} antialiased`}>
-        {children}
-      </body>
+      <body className={`${display.variable} ${body.variable}`}>{children}</body>
     </html>
   );
 }
