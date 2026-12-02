@@ -102,3 +102,8 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Sections get tabindex=-1 when focused by an in-page link; no ring for those. */
+[tabindex="-1"]:focus {
+  outline: none;
+}

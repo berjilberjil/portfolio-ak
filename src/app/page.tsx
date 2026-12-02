@@ -5,6 +5,8 @@ import Products from "@/components/products";
 import About from "@/components/about";
 import Proof from "@/components/proof";
 import Contact from "@/components/contact";
+import Jury from "@/components/jury";
+import HashLinks from "@/components/hash-links";
 
 export default function Home() {
   return (
@@ -15,6 +17,7 @@ export default function Home() {
       >
         Skip to content
       </a>
+      <HashLinks />
       <Nav />
       <main id="main">
         <Hero />
@@ -22,6 +25,7 @@ export default function Home() {
         <Products />
         <About />
         <Proof />
+        <Jury />
         <Contact />
       </main>
     </>

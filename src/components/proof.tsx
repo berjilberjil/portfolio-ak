@@ -55,7 +55,7 @@ export default function Proof() {
           >
             Also shipped at Bulkpe
           </h3>
-          <ul className="mt-8 grid gap-x-10 gap-y-14 md:grid-cols-2">
+          <ul className="mt-8 grid gap-x-10 gap-y-14 md:grid-cols-2 xl:grid-cols-3">
             {bulkpeDemos.map((d) => (
               <li key={d.title}>
                 {d.media.kind === "youtube" ? (

@@ -208,6 +208,58 @@ export const bulkpeDemos: Demo[] = [
         "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7206267300151259136",
     },
   },
+  {
+    title: "Bulkpe 2025 Wrapped",
+    text: "A year-in-review for Bulkpe customers that shows them how their business did in 2025. The team built it in two days.",
+    href: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7411301098520555520",
+    linkLabel: "Open the post",
+    media: {
+      kind: "video",
+      src: "https://dms.licdn.com/playlist/vid/v2/D5605AQFTtDQ0w9qXOg/mp4-720p-30fp-crf28/B56ZtlSIKOJsCI-/0/1766930812751?e=2147483647&v=beta&t=T88C6D4GMrXNxkzuUhBsaGWG4K86n3iFrSQ3XPpA2BU",
+      poster:
+        "https://media.licdn.com/dms/image/v2/D5605AQFTtDQ0w9qXOg/videocover-high/B56ZtlSIKOJsBU-/0/1766930811066?e=2147483647&v=beta&t=IMC12NyUzUzSQO1Z0CyotITsstJlFcM-3lfRal03xe4",
+      fallbackEmbed:
+        "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7411301098520555520",
+    },
+  },
+];
+
+export type JuryPost = {
+  event: string;
+  where: string;
+  note: string;
+  embed: string;
+  href: string;
+};
+
+export const juryQuote = {
+  text: "A special thanks to Aakash S. for being an incredibly supportive judge. Your encouragement, constructive feedback, and positive attitude gave us the confidence to present our idea with conviction, even when we were nervous.",
+  name: "Yogalakshmi S",
+  role: "Team Next Gen Makers, FinBehaviour Hackathon 2026",
+};
+
+export const juryPosts: JuryPost[] = [
+  {
+    event: "Blaze A Trail 4.0",
+    where: "St. Joseph's College of Engineering, Aug 2026",
+    note: "My post from the 24-hour hackathon",
+    embed: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7491434294129786880",
+    href: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7491434294129786880",
+  },
+  {
+    event: "FinBehaviour Hackathon 2026",
+    where: "Shiv Nadar University, Chennai, Aug 2026",
+    note: "Bulkpe's wrap-up of the evaluation panel",
+    embed: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7492855269564076032",
+    href: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7492855269564076032",
+  },
+  {
+    event: "FinBehaviour Hackathon 2026",
+    where: "Team Next Gen Makers, SpendWise AI",
+    note: "A team I judged, writing about the day",
+    embed: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7492971719947706368",
+    href: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7492971719947706368",
+  },
 ];
 
 export type SkillGroup = "app" | "game" | "web" | "backend";
